@@ -1,0 +1,559 @@
+
+> bot-busca-karavel@1.0.0 start
+> node server.js
+
+(node:9505) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Listening on port 5001...
+Browsers: 0 de 5
+Mon Sep 16 2024 12:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 12:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 12:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 13:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 13:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 13:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 13:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 14:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 14:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 14:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 14:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 15:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 15:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 15:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 15:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 16:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 16:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 16:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 16:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 17:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+
+> bot-busca-karavel@1.0.0 start
+> node server.js
+
+(node:10696) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Listening on port 5001...
+Browsers: 0 de 5
+Mon Sep 16 2024 17:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 17:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 17:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 18:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 18:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 18:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 18:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 19:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 19:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 19:30:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 19:45:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 20:00:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+Browsers: 0 de 5
+Mon Sep 16 2024 20:15:00 GMT+0000 (Coordinated Universal Time) - Iniciando tarefa programada: INICIAR NOVOS BROWSERS
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near feature `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Erro na inicialização do browser: Error: Failed to launch the browser process! spawn /Applications/Google Chrome.app/Contents/MacOS/Google Chrome ENOENT
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+Browser já estava fechado.
+/home/ubuntu/zarpar-bots/node_modules/express/lib/view.js:84
+      throw new Error('Module "' + mod + '" does not provide a view engine.')
+            ^
+
+Error: Module "html" does not provide a view engine.
+    at new View (/home/ubuntu/zarpar-bots/node_modules/express/lib/view.js:84:13)
+    at Function.render (/home/ubuntu/zarpar-bots/node_modules/express/lib/application.js:587:12)
+    at ServerResponse.render (/home/ubuntu/zarpar-bots/node_modules/express/lib/response.js:1039:7)
+    at file:///home/ubuntu/zarpar-bots/server.js:20:7
+    at Layer.handle [as handle_request] (/home/ubuntu/zarpar-bots/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/ubuntu/zarpar-bots/node_modules/express/lib/router/route.js:144:13)
+    at Route.dispatch (/home/ubuntu/zarpar-bots/node_modules/express/lib/router/route.js:114:3)
+    at Layer.handle [as handle_request] (/home/ubuntu/zarpar-bots/node_modules/express/lib/router/layer.js:95:5)
+    at /home/ubuntu/zarpar-bots/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/ubuntu/zarpar-bots/node_modules/express/lib/router/index.js:346:12)
+
+Node.js v22.8.0
